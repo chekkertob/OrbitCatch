@@ -1,6 +1,6 @@
 import type { Address } from 'viem'
 
-const deployedAddress = '0x0000000000000000000000000000000000000000'
+const deployedAddress = '0xc61A4Ddd0ACEB0A85c6C15E02A028c018d495843'
 const configuredAddress = import.meta.env.VITE_ORBIT_CATCH_CONTRACT_ADDRESS
 const zeroAddress = '0x0000000000000000000000000000000000000000'
 const activeAddress = configuredAddress || deployedAddress
